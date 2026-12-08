@@ -63,4 +63,4 @@ Comparison Table between R-134a and R-1234yf:
 Finally, although the cooling capacity and evaporator temperatures remain unchanged, changing refrigerants would cause significant changes in the performance requirements of the new system. Both the required mass flow rate and inlet volumetric flow rate increase, and it cannot be guaranteed that the original compressor and expansion valve may meet these new flow requirements. Additionally, other values like the compressor displacement and the compressor power increase by 14.49% and 10.39%, respectively. These changes in system performance would require an analysis of the original compressor and expansion valve to ensure that the air-conditioning system works as safely and efficiently as possible. 
 
 Handwritten calculations:
-![Handwritten calculations](/assets/images/refrigerant-calculations.png)
+![Handwritten calculations]({{ "/assets/images/refrigerant-calculations.png" | relative_url }})
