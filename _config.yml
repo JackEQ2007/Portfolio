@@ -7,15 +7,15 @@
 
 
 # Site Settings
-title                    : Your Name
-name                     : Your Name
+title                    : Jack Edward Quintana
+name                     : Jack Edward Quintana
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [What you like working on.]"
+description              : "Mechanical engineering student at Cornell. Interested in design and manufacturing in the automotive and aerospace industries."
 
 # Theme and Style
 theme: jekyll-theme-minimal
-color_scheme: light # light/default, dark, aqua, or desert
+color_scheme: dark # light/default, dark, aqua, or desert
 
 sass:
   style: compressed

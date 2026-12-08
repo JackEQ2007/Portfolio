@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am a student at Cornell University pursuing a mechanical engineering degree. Currently taking Statics and Mechanichs of Solids and Thermodynamics. Additionally, I am looking for internships and open to teams, where I can get hands on experience with engineering.
